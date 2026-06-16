@@ -67,10 +67,11 @@ export default function App() {
     canvas.width = CANVAS_W
     canvas.height = CANVAS_H
     const ctx = canvas.getContext('2d', { willReadFrequently: true })
-    ctx.fillStyle = '#ffffff'
+    ctx.fillStyle = '#ffffff' // MS Paint default background (Color 2)
     ctx.fillRect(0, 0, CANVAS_W, CANVAS_H)
     ctx.lineCap = 'round'
     ctx.lineJoin = 'round'
+    ctx.strokeStyle = '#000000' // MS Paint default foreground (Color 1)
     ctxRef.current = ctx
   }, [])
 
